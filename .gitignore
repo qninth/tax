@@ -2,3 +2,5 @@ node_modules/
 package*.json
 shot-*.png
 cases.json
+live.html
+shot-live.png
